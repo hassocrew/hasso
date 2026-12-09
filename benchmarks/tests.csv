@@ -1,0 +1,38 @@
+key,name,subject,counts_for_subject,url
+mmlu-redux,MMLU-Redux,knowledge,,https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0
+mmlu-pro,MMLU-Pro,knowledge,,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+mmmlu,MMMLU,knowledge,,https://huggingface.co/datasets/openai/MMMLU
+gpqa-diamond,GPQA Diamond,knowledge,yes,https://github.com/idavidrein/gpqa
+supergpqa,SuperGPQA,knowledge,,https://huggingface.co/datasets/m-a-p/SuperGPQA
+hle,Humanity’s Last Exam,knowledge,,https://lastexam.ai
+aa-lcr,AA-LCR,knowledge,,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+longbench-v2,LongBench v2,knowledge,,https://longbench2.github.io
+aime26,AIME 2026,maths,yes,https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions
+aime25,AIME 2025,maths,,https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions
+hmmt26,HMMT February 2026,maths,,https://www.hmmt.org
+hmmt25,HMMT February 2025,maths,,https://www.hmmt.org
+livecodebench-v6,LiveCodeBench v6,coding,,https://livecodebench.github.io
+bigcodebench,BigCodeBench,coding,,https://bigcode-bench.github.io
+swe-bench-verified,SWE-bench Verified,coding,,https://www.swebench.com
+swe-bench-multilingual,SWE-bench Multilingual,coding,,https://www.swebench.com/multilingual.html
+swe-bench-pro,SWE-Bench Pro,coding,,https://scale.com/leaderboard/swe_bench_pro_public
+terminal-bench-2,Terminal-Bench 2,coding,yes,https://www.tbench.ai
+aider-polyglot,Aider Polyglot,coding,,https://aider.chat/docs/leaderboards/
+ifbench,IFBench,instructions,yes,https://github.com/allenai/IFBench
+ifeval,IFEval,instructions,,https://huggingface.co/datasets/google/IFEval
+multi-if,Multi-IF,instructions,,https://huggingface.co/datasets/facebook/Multi-IF
+bfcl-v3,BFCL v3,tools,,https://gorilla.cs.berkeley.edu/leaderboard.html
+bfcl-v4,BFCL v4,tools,,https://gorilla.cs.berkeley.edu/leaderboard.html
+tau2-bench,τ²-Bench,tools,yes,https://github.com/sierra-research/tau2-bench
+tau3-bench,τ³-Bench,tools,,https://github.com/sierra-research/tau2-bench
+mcp-atlas,MCP Atlas,tools,,https://scale.com/leaderboard/mcp_atlas
+appworld,AppWorld,tools,,https://appworld.dev
+browsecomp,BrowseComp,tools,,https://openai.com/index/browsecomp/
+mmmu-pro,MMMU-Pro,vision,yes,https://mmmu-benchmark.github.io
+mmmu,MMMU,vision,,https://mmmu-benchmark.github.io
+charxiv,CharXiv (reasoning),vision,,https://charxiv.github.io
+omnidocbench,OmniDocBench,vision,,https://github.com/opendatalab/OmniDocBench
+realworldqa,RealWorldQA,vision,,https://huggingface.co/datasets/xai-org/RealworldQA
+mathvision,MathVision,vision,,https://mathllm.github.io/mathvision/
+mathvista,MathVista,vision,,https://mathvista.github.io
+hallusionbench,HallusionBench,vision,,https://github.com/tianyi-lab/HallusionBench

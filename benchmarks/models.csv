@@ -1,0 +1,57 @@
+model,maker,where,file,quantisation,revision,memory_gb,knowledge,maths,coding,instructions,tools,vision
+Qwen 3.8 27B,Alibaba,on this computer,Qwen3.8-27B-UD-Q4_K_M.gguf,Q4_K_M,4ca720788d1e01f1bff70c033e0d0028fd02e502,18.4,89.2,80.0,73.0,79.5,83.3,76.3
+Gemma 4 31B,Google,on this computer,gemma-4-31B_q4_0-it.gguf,Q4_0,59dde24573e7e61570dba08b18a2e1fe246955ed,19.9,84.3,89.2,43.4,75.6,76.9,76.9
+Qwen 3.6 27B,Alibaba,on this computer,Qwen3.6-27B-Q4_K_M.gguf,Q4_K_M,82d411acf4a06cfb8d9b073a5211bf410bfc29bf,18.9,87.8,94.1,59.3,67.6,88.3,75.8
+"Qwen 3.6 35B, 8-bit",Alibaba,on this computer,Qwen3.6-35B-A3B-Q8_0.gguf,Q8_0,a483e9e6cbd595906af30beda3187c2663a1118c,39.4,86.0,92.7,51.5,64.4,79.6,75.3
+GPT-OSS 20B,OpenAI,on this computer,gpt-oss-20b-MXFP4.gguf,MXFP4,15dcfc7e7c608c6161507211ed43c5b590801b4b,13.0,71.5,83.3,13.9,65.1,56.7,
+Gemma 4 26B,Google,on this computer,gemma-4-26B_q4_0-it.gguf,Q4_0,d1c082be9cf3c8a514acf63b8761f4b41935842e,15.5,82.3,88.3,39.0,72.4,68.2,73.8
+Granite 4.2 30B,IBM,on this computer,granite-4.2-30b-Q4_K_M.gguf,Q4_K_M,27b350a791e81d9a4d1ddca1c49282e9ec533768,18.8,66.4,73.3,29.2,77.2,76.7,
+Qwen 3.6 35B,Alibaba,on this computer,Qwen3.6-35B-A3B-UD-Q4_K_M.gguf,Q4_K_M,a483e9e6cbd595906af30beda3187c2663a1118c,24.4,86.0,92.7,51.5,64.4,83.3,75.3
+Gemma 4 12B,Google,on this computer,gemma-4-12b-it-qat-q4_0.gguf,Q4_0,29d097773436b69ff9feafd636ab4cf873786537,7.9,78.8,77.5,27.3,73.5,69.0,69.1
+Ministral 3 14B,Mistral,on this computer,Ministral-3-14B-Instruct-2512-Q4_K_M.gguf,Q4_K_M,74fac473c43357d7fb2671713608183cc72496d0,9.9,57.2,36.7,9.7,32.0,35.0,49.8
+Qwen 3.5 9B,Alibaba,on this computer,Qwen3.5-9B-Q4_K_M.gguf,Q4_K_M,3885219b6810b007914f3a7950a8d1b469d598a5,7.3,81.7,53.3,29.2,64.5,79.1,70.1
+Granite 4.2 8B,IBM,on this computer,granite-4.2-8b-Q4_K_M.gguf,Q4_K_M,93f3f6a8938ee922b784cf4e5b4203cd3428df8f,6.0,64.1,56.7,20.6,79.3,56.7,
+Gemma 4 E4B,Google,on this computer,gemma-4-E4B_q4_0-it.gguf,Q4_0,4b4a2c1d584be7264f87aac328a1bc739ce81b6c,6.0,58.6,42.5,1.9,44.2,42.2,52.6
+Ministral 3 8B,Mistral,on this computer,Ministral-3-8B-Instruct-2512-Q4_K_M.gguf,Q4_K_M,0102285ad796bd99af90f58de616092e5630e970,6.7,47.1,23.3,4.1,29.1,28.3,46.0
+Qwen 3.5 4B,Alibaba,on this computer,Qwen3.5-4B-Q4_K_M.gguf,Q4_K_M,e87f176479d0855a907a41277aca2f8ee7a09523,4.0,76.2,40.0,25.8,59.2,79.9,66.3
+Qwen 3.5 2B,Alibaba,on this computer,Qwen3.5-2B-Q4_K_M.gguf,Q4_K_M,f6d5376be1edb4d416d56da11e5397a961aca8ae,2.2,51.6,0.0,3.0,41.3,48.8,50.3
+Gemma 4 E2B,Google,on this computer,gemma-4-E2B_q4_0-it.gguf,Q4_0,675cff42a74c774d6cb76f76d8eacb49b48c9b93,4.0,43.4,37.5,0.4,38.0,24.5,44.2
+Qwen 3.8 Flash Next,Alibaba,on this computer,UD-IQ3_XXS/Qwen3.8-Flash-Next-UD-IQ3_XXS-00001-of-00004.gguf,IQ3_XXS,d96201194f103c906994f283f504209dc8d2a10c,87.5,91.7,,86.1,81.3,,78.6
+Inkling 2 Mini,Thinking Machines,on this computer,Inkling-2-Mini-UD-Q4_K_XL.gguf,UD-Q4_K_XL,8078d149286eec7193795413b9e0643da6d11fa1,19.2,73.0,66.7,71.6,59.0,89.5,74.9
+Qwen 3.8 27B for pi,Alibaba,on this computer,Qwen3.8-27B-UD-Q4_K_M.gguf,Q4_K_M,4ca720788d1e01f1bff70c033e0d0028fd02e502,18.7,,,56.6,,,
+Qwen4 35B-A3B,Alibaba,on this computer,UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf,UD-Q4_K_XL,85a51187d937d87d799be9a10fa30732ee31432c,27.0,,,,,,
+"Inkling 2 Mini, smaller",Thinking Machines,on this computer,Inkling-2-Mini-UD-Q3_K_XL.gguf,UD-Q3_K_XL,8078d149286eec7193795413b9e0643da6d11fa1,14.8,75.3,70.0,71.6,64.0,80.0,74.9
+Muse Glimmer 30B,Meta,on this computer,Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf,Q4_K_M,b44f1072cf75e918a1b82a3a17b45c4389b076e7,19.2,83.5,94.7,51.7,77.0,80.0,74.0
+Nemotron 3.5 Bolt 74B,NVIDIA,on this computer,NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf,IQ2,e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246,24.9,86.4,73.3,51.0,67.0,76.7,57.3
+Ornith 1.5 35B,DeepReinforce,on this computer,Ornith-1.5-35B-A3B-Q4_K_M.gguf,Q4_K_M,64b0493d34a5ca4c1b4ad67bb99b41d74b4f07d6,23.9,85.8,73.3,67.8,37.0,91.7,76.0
+"Qwen4 35B-A3B, smaller",Alibaba,on this computer,UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf,UD-Q3_K_XL,85a51187d937d87d799be9a10fa30732ee31432c,21.5,,,,,,
+Bonsai 2 27B,Prism ML,on this computer,Ternary-Bonsai-2-27B-Q2_0.gguf,Q2_0,839bd57023c1558945afea70a74fa83c054f35f9,9.0,76.1,95.8,,74.0,73.3,75.5
+Flint,Recursive,on this computer,flint-UD-Q4_K_XL.gguf,Q4_K_XL,20468edfc38ab43d6914cc88b08cbecb05d0fc62,26.3,61.2,86.7,54.9,84.0,65.0,
+Nemotron 3.5 Lightning 30B,NVIDIA,on this computer,NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Q4_0.gguf,Q4_0,8cd082170ed313484be1cf44f256a5caa2cfdad3,20.0,75.4,73.3,24.6,71.9,70.0,
+LFM2.5 24B,Liquid AI,on this computer,LFM2.5-24B-A2B-UD-Q4_K_XL.gguf,Q4_K_XL,aacc77834f6aa568c93b4dbd6d295059736be98c,15.8,71.7,73.3,,76.0,80.0,
+Ornith 1.5 9B,DeepReinforce,on this computer,Ornith-1.5-9B-Q4_K_M.gguf,Q4_K_M,abdd624b12ebf020b767fff532ff44fe552b28c3,7.4,62.4,16.7,46.2,21.0,73.3,56.0
+Nemotron 3.5 Bolt E4B,NVIDIA,on this computer,Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf,Q4_K_M,1db54d5b12533ff1bcaa8e42cf4c667988a1f1be,6.9,51.9,40.0,,64.0,52.3,
+LFM3 1.7B,Liquid AI,on this computer,LFM3-1.7B-Q4_K_M.gguf,Q4_K_M,cd0c74c575b5c416f3011b5b4c298077f26ca8c2,1.6,50.6,66.7,12.9,64.0,80.0,
+GPT-5.4 mini,OpenAI,"online, free",,,,,88.0,,60.0,,76.4,76.6
+GPT-OSS 120B,OpenAI,"online, free",,,,,80.1,,,,,
+Free models,Various,"online, free",,,,,,,,,,
+Qwen Flash,Alibaba,"online, free",,,,,,,,,,
+GLM-4.7 Flash,Z.ai,"online, free",,,,,75.2,80.3,26.1,60.8,79.5,
+Gemma 4 26B,Google,"online, free",,,,,82.3,88.3,39.0,72.4,68.2,73.8
+Mistral Small 4,Mistral,"online, free",,,,,76.9,,21.0,48.2,,56.8
+GPT-6.1 Terra,OpenAI,"online, free",,,,,,,,,,85.5
+Claude Opus 5.5,Anthropic,"online, paid",,,,,,,,,,87.7
+Claude Fable 5.2,Anthropic,"online, paid",,,,,,,,,,
+GPT-6.2 Astra,OpenAI,"online, paid",,,,,97.0,,,,,
+GPT-6 Astra,OpenAI,"online, paid",,,,,96.0,,,,,86.7
+GPT-6.1 Sol,OpenAI,"online, paid",,,,,,,,,,86.3
+GPT-6.2 Sol,OpenAI,"online, paid",,,,,96.0,,,,,
+Claude Sonnet 5.5,Anthropic,"online, paid",,,,,,,,,,
+Gemini 3.1 Pro,Google,"online, paid",,,,,94.3,,68.5,77.1,95.1,80.5
+GPT-5.5,OpenAI,"online, paid",,,,,93.6,,82.7,,88.4,81.2
+Grok 4.3,xAI,"online, paid",,,,,90.1,,39.7,81.3,,78.1
+GPT-6.1 Terra,OpenAI,"online, paid",,,,,,,,,,85.5
+Claude Haiku 5.5,Anthropic,"online, paid",,,,,,,,,,
+GPT-5.4 mini,OpenAI,"online, paid",,,,,88.0,,60.0,,76.4,76.6
+Mistral Medium,Mistral,"online, paid",,,,,74.8,,50.6,68.8,,64.9
+GPT-6 Luna,OpenAI,"online, paid",,,,,,,,,,79.9

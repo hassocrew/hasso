@@ -1,0 +1,57 @@
+model,benchmark,subject,score,measured_on,mode,note,source
+Qwen 3.8 27B,AIME 2026,maths,80.0,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/qwen-3.8-27b/aime26/
+Qwen 3.8 27B,τ²-Bench,tools,83.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/qwen-3.8-27b/tau2-bench/
+Qwen 3.6 27B,τ²-Bench,tools,88.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/qwen-3.6-27b/tau2-bench/
+GPT-OSS 20B,AIME 2026,maths,83.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/gpt-oss-20b/aime26/
+GPT-OSS 20B,τ²-Bench,tools,56.7,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/gpt-oss-20b/tau2-bench/
+Granite 4.2 30B,AIME 2026,maths,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/granite-4.2-30b/aime26/
+Granite 4.2 30B,τ²-Bench,tools,76.7,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/granite-4.2-30b/tau2-bench/
+Qwen 3.6 35B,τ²-Bench,tools,83.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/qwen-3.6-35b/tau2-bench/
+Ministral 3 14B,AIME 2026,maths,36.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/ministral-3-14b/aime26/
+Ministral 3 14B,τ²-Bench,tools,35.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/ministral-3-14b/tau2-bench/
+Qwen 3.5 9B,AIME 2026,maths,53.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/qwen-3.5-9b/aime26/
+Granite 4.2 8B,AIME 2026,maths,56.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/granite-4.2-8b/aime26/
+Granite 4.2 8B,τ²-Bench,tools,56.7,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/granite-4.2-8b/tau2-bench/
+Ministral 3 8B,AIME 2026,maths,23.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/ministral-3-8b/aime26/
+Ministral 3 8B,τ²-Bench,tools,28.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/ministral-3-8b/tau2-bench/
+Qwen 3.5 4B,AIME 2026,maths,40.0,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/qwen-3.5-4b/aime26/
+Qwen 3.5 2B,AIME 2026,maths,0.0,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/qwen-3.5-2b/aime26/
+Inkling 2 Mini,MMLU-Pro,knowledge,78.0,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini/mmlu-pro/
+Inkling 2 Mini,AIME 2026,maths,66.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini/aime26/
+Inkling 2 Mini,IFBench,instructions,59.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini/ifbench/
+"Inkling 2 Mini, smaller",MMLU-Pro,knowledge,79.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini-q3/mmlu-pro/
+"Inkling 2 Mini, smaller",AIME 2026,maths,70.0,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini-q3/aime26/
+"Inkling 2 Mini, smaller",IFBench,instructions,64.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini-q3/ifbench/
+"Inkling 2 Mini, smaller",τ²-Bench,tools,80.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/inkling-2-mini-q3/tau2-bench/
+Muse Glimmer 30B,τ²-Bench,tools,80.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/muse-glimmer-30b/tau2-bench/
+Nemotron 3.5 Bolt 74B,AIME 2026,maths,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-74b/aime26/
+Nemotron 3.5 Bolt 74B,IFBench,instructions,67.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-74b/ifbench/
+Nemotron 3.5 Bolt 74B,τ²-Bench,tools,76.7,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-74b/tau2-bench/
+Nemotron 3.5 Bolt 74B,MMMU-Pro,vision,57.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 1730 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-74b/mmmu-pro/
+Ornith 1.5 35B,MMLU-Pro,knowledge,85.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-35b/mmlu-pro/
+Ornith 1.5 35B,AIME 2026,maths,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-35b/aime26/
+Ornith 1.5 35B,IFBench,instructions,37.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-35b/ifbench/
+Ornith 1.5 35B,τ²-Bench,tools,91.7,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-35b/tau2-bench/
+Ornith 1.5 35B,MMMU-Pro,vision,76.0,the file hassō downloads,thinking,measured by hassō on this file: 150 of 1730 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-35b/mmmu-pro/
+Bonsai 2 27B,τ²-Bench,tools,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/bonsai-2-27b/tau2-bench/
+Flint,MMLU-Pro,knowledge,71.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/flint/mmlu-pro/
+Flint,AIME 2026,maths,86.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/flint/aime26/
+Flint,IFBench,instructions,84.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/flint/ifbench/
+Flint,τ²-Bench,tools,65.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/flint/tau2-bench/
+Nemotron 3.5 Lightning 30B,AIME 2026,maths,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-lightning-30b/aime26/
+Nemotron 3.5 Lightning 30B,τ²-Bench,tools,70.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-lightning-30b/tau2-bench/
+LFM2.5 24B,MMLU-Pro,knowledge,77.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/lfm2.5-24b/mmlu-pro/
+LFM2.5 24B,AIME 2026,maths,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/lfm2.5-24b/aime26/
+LFM2.5 24B,IFBench,instructions,76.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/lfm2.5-24b/ifbench/
+LFM2.5 24B,τ²-Bench,tools,80.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/lfm2.5-24b/tau2-bench/
+Ornith 1.5 9B,MMLU-Pro,knowledge,72.0,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-9b/mmlu-pro/
+Ornith 1.5 9B,AIME 2026,maths,16.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-9b/aime26/
+Ornith 1.5 9B,IFBench,instructions,21.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-9b/ifbench/
+Ornith 1.5 9B,τ²-Bench,tools,73.3,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-9b/tau2-bench/
+Ornith 1.5 9B,MMMU-Pro,vision,56.0,the file hassō downloads,thinking,measured by hassō on this file: 150 of 1730 questions,https://hasso.studio/api/cloud/bench/ornith-1.5-9b/mmmu-pro/
+Nemotron 3.5 Bolt E4B,MMLU-Pro,knowledge,66.0,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-e4b/mmlu-pro/
+Nemotron 3.5 Bolt E4B,AIME 2026,maths,40.0,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/nemotron-3.5-bolt-e4b/aime26/
+LFM3 1.7B,MMLU-Pro,knowledge,65.3,the file hassō downloads,thinking,measured by hassō on this file: 150 of 12032 questions,https://hasso.studio/api/cloud/bench/lfm3-1.7b/mmlu-pro/
+LFM3 1.7B,AIME 2026,maths,66.7,the file hassō downloads,thinking,measured by hassō on this file: all 30 questions,https://hasso.studio/api/cloud/bench/lfm3-1.7b/aime26/
+LFM3 1.7B,IFBench,instructions,64.0,the file hassō downloads,thinking,measured by hassō on this file: 100 of 300 questions,https://hasso.studio/api/cloud/bench/lfm3-1.7b/ifbench/
+LFM3 1.7B,τ²-Bench,tools,80.0,the file hassō downloads,thinking,measured by hassō on this file: all 60 questions,https://hasso.studio/api/cloud/bench/lfm3-1.7b/tau2-bench/
