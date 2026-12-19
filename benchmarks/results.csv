@@ -422,7 +422,6 @@ Mistral Small 4,Humanity’s Last Exam,knowledge,9.9,the full model,thinking,"Ar
 Mistral Small 4,Terminal-Bench 2,coding,21.0,the full model,thinking,Terminal-Bench 2.1; Artificial Analysis,https://artificialanalysis.ai/models/mistral-small-4,
 Mistral Small 4,IFBench,instructions,48.2,the full model,thinking,"Artificial Analysis, reasoning variant",https://artificialanalysis.ai/models/mistral-small-4,
 Mistral Small 4,MMMU-Pro,vision,56.8,the full model,thinking,"Artificial Analysis, reasoning variant",https://artificialanalysis.ai/models/mistral-small-4,
-GPT-6.1 Terra,MMMU-Pro,vision,85.5,the full model,,"MMMU-Pro (Vision), max effort",https://openai.com/index/introducing-gpt-6-1-terra/,
 Claude Opus 5.5,Humanity’s Last Exam,knowledge,61.4,the full model,,"Artificial Analysis, Max effort",https://artificialanalysis.ai/models/claude-opus-5-5,
 Claude Opus 5.5,MMMU-Pro,vision,87.7,the full model,,"Artificial Analysis, Max effort",https://artificialanalysis.ai/models/claude-opus-5-5,
 Claude Fable 5.2,Humanity’s Last Exam,knowledge,74.3,the full model,,"Artificial Analysis, Max effort",https://artificialanalysis.ai/models/claude-fable-5-2,
