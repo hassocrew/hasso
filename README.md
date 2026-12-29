@@ -11,6 +11,14 @@ hassō is a free AI agent for your computer, for Windows and Mac, with Linux in 
 
 By default it asks before it changes anything, and almost every change can be undone.
 
+<a href="https://hasso.studio/?v=gh1"><img src="https://hasso.studio/images/hasso/hasso-paints-a-bird-in-paint-on-windows.webp" alt="hassō beside Microsoft Paint on Windows, with the bird it has just painted: a blue wing, a red and yellow belly, on a branch"></a>
+
+*hassō painted this bird in Paint, with the mouse and keyboard.*
+
+<a href="https://hasso.studio/?v=gh1"><img src="https://hasso.studio/images/hasso/hasso-builds-a-house-in-sketchup-from-photos.webp" alt="hassō beside SketchUp on Windows, with the 3D model of a brick and timber house it built from three photos"></a>
+
+*Three photos of a house became this 3D model in SketchUp.*
+
 It's free to use, with no account, no API key and no card; daily limits apply to the free online models. Where your computer can run an AI model well, hassō runs it there through llama.cpp, privately, and it works without internet. Otherwise it uses free online models. When you pick a model or service yourself, it shows who runs it and in which country. Stronger models, pictures, video and voiceovers are paid add-ons. They are offered only when you ask for something that needs them, with the price first.
 
 **Download:** [hasso.studio/download](https://hasso.studio/download?v=gh1)
